@@ -1,21 +1,41 @@
 const PUBLICATIONS = [
   {
     authors: "Chanhyuk Lee, Wonjung Kim, Patrick Pynadath, Jaehoon Yoo, Satoshi Hayakawa, Ruqi Zhang, Jinwoo Kim, Seunghoon Hong",
-    year: 2026,
+    year: 2027,
     title: "Asynchronous flow map language models.",
-    venue: "arXiv preprint",
+    venue: "International Conference on Learning Representations (ICLR 2027)",
     details: "arXiv:2610.42018",
-    tags: ["preprint"],
+    tags: ["conference"],
     certification: null,
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2610.42018" }
+      { label: "arXiv", url: "https://arxiv.org/abs/2610.42018" },
+      { label: "OpenReview", url: "https://openreview.net/forum?id=GpVgI7Kpu4" }
     ],
-    bibtex: `@article{lee2026asynchronous,
+    bibtex: `@inproceedings{lee2026asynchronous,
       title={Asynchronous Flow Map Language Models},
       author={Chanhyuk Lee and Wonjung Kim and Patrick Pynadath and Jaehoon Yoo and Satoshi Hayakawa and Ruqi Zhang and Jinwoo Kim and Seunghoon Hong},
-      journal={arXiv preprint arXiv:2610.42018},
-      year={2026}
+      booktitle={International Conference on Learning Representations (ICLR 2027)},
+      year={2027}
     }`
+  },
+  {
+    authors: "Jinya Sakurai, Patrick Pynadath, Satoshi Hayakawa, Jaehong Yoon, Xulei Yang, Nancy F Chen, Xun Xu",
+    year: 2027,
+    title: "Simplex relaxation for discrete diffusion.",
+    venue: "International Conference on Learning Representations (ICLR 2027)",
+    details: "arXiv:2608.10615",
+    tags: ["conference"],
+    certification: null,
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2608.10615" },
+      { label: "OpenReview", url: "https://openreview.net/forum?id=FhkR2SEwBZ" }
+    ],
+    bibtex: `@inproceedings{sakurai2026simplex,
+  title={Simplex Relaxation for Discrete Diffusion},
+  author={Sakurai, Jinya and Pynadath, Patrick and Hayakawa, Satoshi and Yoon, Jaehong and Yang, Xulei and Chen, Nancy F and Xu, Xun},
+  booktitle={International Conference on Learning Representations (ICLR 2027)},
+  year={2027}
+}`
   },
   {
     authors: "Ryotaro Kawata, Satoshi Hayakawa, Taiji Suzuki",
@@ -105,24 +125,6 @@ const PUBLICATIONS = [
   title={{MCA}: modality composition awareness for robust composed multimodal retrieval},
   author={Wu, Qiyu and Cui, Shuyang and Hayakawa, Satoshi and Wang, Wei-Yao and Wakaki, Hiromi and Mitsufuji, Yuki},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-  year={2026}
-}`
-  },
-  {
-    authors: "Jinya Sakurai, Patrick Pynadath, Satoshi Hayakawa, Jaehong Yoon, Xulei Yang, Nancy F Chen, Xun Xu",
-    year: 2026,
-    title: "Simplex relaxation for discrete diffusion.",
-    venue: "arXiv preprint",
-    details: "arXiv:2608.10615",
-    tags: ["preprint"],
-    certification: null,
-    links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2608.10615" }
-    ],
-    bibtex: `@article{sakurai2026simplex,
-  title={Simplex Relaxation for Discrete Diffusion},
-  author={Sakurai, Jinya and Pynadath, Patrick and Hayakawa, Satoshi and Yoon, Jaehong and Yang, Xulei and Chen, Nancy F and Xu, Xun},
-  journal={arXiv preprint arXiv:2608.10615},
   year={2026}
 }`
   },

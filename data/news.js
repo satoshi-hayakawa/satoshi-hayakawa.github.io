@@ -1,7 +1,35 @@
 const NEWS = [
   {
-    date: "2026.11",
+    date: "2026.12",
     highlight: true,
+    en: {
+      text: 'Two papers have been accepted at ICLR 2027:',
+      items: [
+        'Simplex Relaxation for Discrete Diffusion (<a href="https://arxiv.org/abs/2608.10615">arXiv</a>)',
+        'Asynchronous Flow Map Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
+      ]
+    },
+    ja: {
+      text: '2件の論文がICLR 2027に採択されました:',
+      items: [
+        'Simplex Relaxation for Discrete Diffusion (<a href="https://arxiv.org/abs/2608.10615">arXiv</a>)',
+        'Asynchronous Flow Map Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
+      ]
+    }
+  },
+  {
+    date: "2026.12",
+    highlight: true,
+    en: {
+      text: 'The research project <a href="https://www.jst.go.jp/pr/info/info1892/index.html">Sampling Foundations for Generative AI through Enhanced Expressivity and Higher-Order Discrete Transport Kernel Sequences</a> has been selected for JST BOOST.'
+    },
+    ja: {
+      text: '研究課題「<a href="https://www.jst.go.jp/pr/info/info1892/index.html">離散輸送核列の表現力向上と高次化による生成AIサンプリング基盤</a>」がJST BOOSTに採択されました。'
+    }
+  },
+    {
+    date: "2026.11",
+    highlight: false,
     en: {
       text: `I was introduced in <a target="_blank" rel="noopener noreferrer" href="https://note.com/isty_magazine/n/na7b205dd2d12">a Japansese article by UTokyo IST</a>.`,
     },
