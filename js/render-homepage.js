@@ -64,9 +64,9 @@ function renderPublicationItem(pub, index) {
   const linksHtml = renderLinks(pub.links, Boolean(pub.bibtex), index);
 
   let venueBlock = `<em>${venue}</em>`;
-  if (certHtml) venueBlock += ` ${certHtml}`;
   if (details) venueBlock += `, ${details}`;
   venueBlock += `.`;
+  if (certHtml) venueBlock += ` ${certHtml}`;
 
   return `
     <li data-tags="${tagsAttr}">
