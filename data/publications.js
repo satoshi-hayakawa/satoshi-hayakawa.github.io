@@ -4,7 +4,7 @@ const PUBLICATIONS = [
     year: 2027,
     title: "Asynchronous flow map language models.",
     venue: "International Conference on Learning Representations (ICLR 2027)",
-    details: "arXiv:2610.42018",
+    details: "accepted",
     tags: ["conference"],
     certification: null,
     links: [
@@ -23,7 +23,7 @@ const PUBLICATIONS = [
     year: 2027,
     title: "Simplex relaxation for discrete diffusion.",
     venue: "International Conference on Learning Representations (ICLR 2027)",
-    details: "arXiv:2608.10615",
+    details: "accepted",
     tags: ["conference"],
     certification: null,
     links: [
@@ -115,17 +115,19 @@ const PUBLICATIONS = [
     year: 2026,
     title: "MCA: modality composition awareness for robust composed multimodal retrieval.",
     venue: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)",
-    details: "accepted",
+    details: "5612-5628",
     tags: ["conference"],
     certification: "oral",
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2510.15543" }
+      { label: "arXiv", url: "https://arxiv.org/abs/2510.15543" },
+      { label: "ACL Anthology", url: "https://aclanthology.org/2026.emnlp-main.246/" }
     ],
     bibtex: `@inproceedings{wu2026mca,
   title={{MCA}: modality composition awareness for robust composed multimodal retrieval},
   author={Wu, Qiyu and Cui, Shuyang and Hayakawa, Satoshi and Wang, Wei-Yao and Wakaki, Hiromi and Mitsufuji, Yuki},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-  year={2026}
+  year={2026},
+  pages={5612--5628}
 }`
   },
   {
@@ -185,39 +187,43 @@ const PUBLICATIONS = [
   {
     authors: "Yuhta Takida, Satoshi Hayakawa, Takashi Shibuya, Masaaki Imaizumi, Naoki Murata, Bac Nguyen, Toshimitsu Uesaka, Chieh-Hsin Lai, Yuki Mitsufuji",
     year: 2026,
-    title: "SONA: learning conditional, unconditional, and mismatching-aware discriminator.",
+    title: "SONA: learning conditional, unconditional, and matching-aware discriminator.",
     venue: "International Conference on Learning Representations (ICLR 2026)",
-    details: "published online",
+    details: "65192–65220",
     tags: ["conference"],
     certification: null,
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2510.04576" },
-      { label: "openreview", url: "https://openreview.net/forum?id=lymykMnKBS" }
+      { label: "openreview", url: "https://openreview.net/forum?id=lymykMnKBS" },
+      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ad5d39b10e37915d7dfda2893d8e924-Abstract-Conference.html" }
     ],
     bibtex: `@inproceedings{takida2026sona,
-  title={{SONA}: learning conditional, unconditional, and mismatching-aware discriminator},
-  author={Takida, Yuhta and Hayakawa, Satoshi and Shibuya, Takashi and Imaizumi, Masaaki and Murata Naoki and Nguyen Bac and Uesaka, Toshimitsu and Lai Chieh-Hsin and Mitsufuji, Yuki},
+  title={{SONA}: learning conditional, unconditional, and matching-aware discriminator},
+  author={Takida, Yuhta and Hayakawa, Satoshi and Shibuya, Takashi and Imaizumi, Masaaki and Murata, Naoki and Nguyen Bac and Uesaka, Toshimitsu and Lai Chieh-Hsin and Mitsufuji, Yuki},
   booktitle={Proceedings of the 14th International Conference on Learning Representations},
-  year={2026}
+  year={2026},
+  pages={65192--65220}
 }`
   },
   {
-    authors: "Yonghyun Park, Chieh-Hsin Lai, Satoshi Hayakawa, Yuhta Takida, Naoki Murata, Wei-Hsiang Liao, Woosung Choi, Kin Wai Cheuk, Junghyun Koo, Yuki Mitsufuji",
+    authors: "Yong-Hyun Park, Chieh-Hsin Lai, Satoshi Hayakawa, Yuhta Takida, Naoki Murata, WeiHsiang Liao, Woosung Choi, Kin Wai Cheuk, Junghyun Koo, Yuki Mitsufuji",
     year: 2026,
-    title: "Concept-TRAK: understanding how diffusion models learn concepts through concept-level attribution.",
+    title: "Concept-TRAK: understanding how diffusion models learn concepts through concept attribution.",
     venue: "International Conference on Learning Representations (ICLR 2026)",
-    details: "published online",
+    details: "93014–93041",
     tags: ["conference"],
     certification: null,
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2507.06547" },
-      { label: "openreview", url: "https://openreview.net/forum?id=TRmIcgMe8I" }
+      { label: "openreview", url: "https://openreview.net/forum?id=TRmIcgMe8I" },
+      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/962a0f260ce5a591a40eeb0ef3978567-Abstract-Conference.html" }
     ],
-    bibtex: `@article{park2026concept,
-  title={Concept-{TRAK}: Understanding how diffusion models learn concepts through concept-level attribution},
-  author={Park, Yonghyun and Lai, Chieh-Hsin and Hayakawa, Satoshi and Takida, Yuhta and Murata, Naoki and Liao, Wei-Hsiang and Choi, Woosung and Cheuk, Kin Wai and Koo, Junghyun and Mitsufuji, Yuki},
+    bibtex: `@inproceedings{park2026concept,
+  title={Concept-{TRAK}: Understanding how diffusion models learn concepts through concept attribution},
+  author={Park, Yong-Hyun and Lai, Chieh-Hsin and Hayakawa, Satoshi and Takida, Yuhta and Murata, Naoki and Liao, WeiHsiang and Choi, Woosung and Cheuk, Kin Wai and Koo, Junghyun and Mitsufuji, Yuki},
   booktitle={Proceedings of the 14th International Conference on Learning Representations},
-  year={2026}
+  year={2026},
+  pages={93014--93041}
 }`
   },
   {
@@ -266,19 +272,21 @@ const PUBLICATIONS = [
     year: 2025,
     title: "Jump your steps: optimizing sampling schedule of discrete diffusion models.",
     venue: "International Conference on Learning Representations (ICLR 2025)",
-    details: "published online",
+    details: "96272–96300",
     tags: ["conference"],
     certification: null,
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2410.07761" },
       { label: "openreview", url: "https://openreview.net/forum?id=pD6TiCpyDR" },
+      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f00aa3e7878d109618f5edeb36e2c6d3-Abstract-Conference.html" },
       { label: "code", url: "https://github.com/sony/jys" }
     ],
     bibtex: `@inproceedings{park2025jump,
   title={Jump your steps: Optimizing sampling schedule of discrete diffusion models},
   author={Park, Yong-Hyun and Lai, Chieh-Hsin and Hayakawa, Satoshi and Takida, Yuhta and Mitsufuji, Yuki},
   booktitle={Proceedings of the 13th International Conference on Learning Representations},
-  year={2025}
+  year={2025},
+  pages={96272--96300}
 }`
   },
     {
