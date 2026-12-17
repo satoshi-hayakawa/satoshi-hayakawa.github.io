@@ -195,7 +195,7 @@ const PUBLICATIONS = [
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2510.04576" },
       { label: "openreview", url: "https://openreview.net/forum?id=lymykMnKBS" },
-      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ad5d39b10e37915d7dfda2893d8e924-Abstract-Conference.html" }
+      { label: "proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ad5d39b10e37915d7dfda2893d8e924-Abstract-Conference.html" }
     ],
     bibtex: `@inproceedings{takida2026sona,
   title={{SONA}: learning conditional, unconditional, and matching-aware discriminator},
@@ -216,7 +216,7 @@ const PUBLICATIONS = [
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2507.06547" },
       { label: "openreview", url: "https://openreview.net/forum?id=TRmIcgMe8I" },
-      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/962a0f260ce5a591a40eeb0ef3978567-Abstract-Conference.html" }
+      { label: "proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/962a0f260ce5a591a40eeb0ef3978567-Abstract-Conference.html" }
     ],
     bibtex: `@inproceedings{park2026concept,
   title={Concept-{TRAK}: Understanding how diffusion models learn concepts through concept attribution},
@@ -278,7 +278,7 @@ const PUBLICATIONS = [
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2410.07761" },
       { label: "openreview", url: "https://openreview.net/forum?id=pD6TiCpyDR" },
-      { label: "ICLR Proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f00aa3e7878d109618f5edeb36e2c6d3-Abstract-Conference.html" },
+      { label: "proceedings", url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f00aa3e7878d109618f5edeb36e2c6d3-Abstract-Conference.html" },
       { label: "code", url: "https://github.com/sony/jys" }
     ],
     bibtex: `@inproceedings{park2025jump,
