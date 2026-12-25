@@ -2,7 +2,7 @@ const PUBLICATIONS = [
   {
     authors: "Chanhyuk Lee, Wonjung Kim, Patrick Pynadath, Jaehoon Yoo, Satoshi Hayakawa, Ruqi Zhang, Jinwoo Kim, Seunghoon Hong",
     year: 2027,
-    title: "Asynchronous flow map language models.",
+    title: "Asynchronous flow maps for flow language models.",
     venue: "International Conference on Learning Representations (ICLR 2027)",
     details: "accepted",
     tags: ["conference"],
@@ -12,7 +12,7 @@ const PUBLICATIONS = [
       { label: "OpenReview", url: "https://openreview.net/forum?id=GpVgI7Kpu4" }
     ],
     bibtex: `@inproceedings{lee2026asynchronous,
-      title={Asynchronous Flow Map Language Models},
+      title={Asynchronous Flow Maps for Flow Language Models},
       author={Chanhyuk Lee and Wonjung Kim and Patrick Pynadath and Jaehoon Yoo and Satoshi Hayakawa and Ruqi Zhang and Jinwoo Kim and Seunghoon Hong},
       booktitle={International Conference on Learning Representations (ICLR 2027)},
       year={2027}

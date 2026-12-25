@@ -6,14 +6,14 @@ const NEWS = [
       text: 'Two papers have been accepted at ICLR 2027:',
       items: [
         'Simplex Relaxation for Discrete Diffusion (<a href="https://arxiv.org/abs/2608.10615">arXiv</a>)',
-        'Asynchronous Flow Map Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
+        'Asynchronous Flow Maps for Flow Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
       ]
     },
     ja: {
       text: '2件の論文がICLR 2027に採択されました:',
       items: [
         'Simplex Relaxation for Discrete Diffusion (<a href="https://arxiv.org/abs/2608.10615">arXiv</a>)',
-        'Asynchronous Flow Map Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
+        'Asynchronous Flow Maps for Flow Language Models (<a href="https://arxiv.org/abs/2610.42018">arXiv</a>)'
       ]
     }
   },
